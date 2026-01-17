@@ -1,9 +1,15 @@
 import {Dropdown} from "../src/components/dropdown.js";
 import {Modal} from "../src/components/modal.js";
+import {Note} from "../src/components/note.js";
+
+new Note();
 
 const dropDown = new Dropdown("#dropdown1");
 const dropDown2 = new Dropdown("#dropdown2");
 const modal1 = new Modal("#modal1", false);
+
+document.getElementById('note-1').setAttribute('theme','warning');
+document.getElementById('note-1').setAttribute('theme','danger');
 /*
 const bearer = "bear!";
 fetch('/api.php?q=elements/list/2', {}).then(r => r.json()).then(r => console.log(r));
