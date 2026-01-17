@@ -1,0 +1,21 @@
+
+.note {
+    padding: var(--spacing-lg);
+    background: var(--color-bg);
+    border-bottom: 1px solid var(--color-border);
+    color: var(--color-text-light);
+    font-size: 0.9375rem;
+    flex-shrink: 0;
+}
+.note.standalone {
+    margin:  var(--spacing-md);
+    border-radius: var(--radius);
+    border-bottom: none;
+}
+.note a {
+    color: var(--color-active);
+    text-decoration: underline;
+}
+.note a:hover {
+    color: var(--color-link-hover);
+}

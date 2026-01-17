@@ -1,0 +1,135 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html, body {
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.7;
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    font-size: 16px;
+    padding: 0;
+    margin: 0;
+}
+
+/* Text sizes */
+.text-sm {
+    font-size: 0.875rem;
+}
+.text-md {
+    font-size: 1rem;
+}
+.text-lg {
+    font-size: 1.125rem;
+}
+
+/* headers sizes */
+h1 {
+    font-size: 1.875rem;
+    font-weight: 300;
+    letter-spacing: -0.01em;
+}
+h2 {
+    font-size: 1.5rem;
+    font-weight: 300;
+    letter-spacing: -0.01em;
+}
+h3 {
+    font-size: 1.25rem;
+    font-weight: 300;
+    letter-spacing: -0.01em;
+}
+h4 {
+    font-size: 1.125rem;
+    font-weight: 300;
+    letter-spacing: -0.01em;
+}
+h5 {
+    font-size: 1rem;
+    font-weight: 300;
+    letter-spacing: -0.01em;
+}
+
+
+
+/* Text colors */
+.text-light {
+    color: var(--color-text-light)!important;
+}
+.text-lighter {
+    color: var(--color-text-lighter)!important;
+}
+.danger-text {
+    color: var(--color-fg-danger)!important;
+}
+.danger-bg {
+    background-color: var(--color-bg-danger)!important;
+}
+.warning-text {
+    color: var(--color-fg-warning)!important;
+}
+.warning-bg {
+    background-color: var(--color-bg-warning)!important;
+}
+
+
+/* Links */
+a {
+    color: var(--color-link);
+    text-decoration: none;
+    transition: color 0.2s;
+}
+a:hover {
+    color: var(--color-link-hover);
+}
+
+
+.wrapper {
+    display: flex;
+    gap: 0;
+    height: 100vh;
+    width: 100%;
+}
+
+.sidebar {
+    width: 280px;
+    background: var(--color-surface);
+    padding: var(--spacing-lg);
+    height: 100%;
+    overflow-y: auto;
+    border-right: 1px solid var(--color-border);
+    box-shadow: var(--shadow-sm);
+    flex-shrink: 0;
+}
+
+.sidebar h2 {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--color-text);
+    margin-bottom: var(--spacing-lg);
+    letter-spacing: -0.01em;
+}
+
+.container {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    padding: var(--spacing-md) var(--spacing-xl);
+    border-bottom: 1px solid var(--color-border);
+    flex-shrink: 0;
+    background: var(--color-surface);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}

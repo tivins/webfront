@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Theme test</title>
+    <link rel="stylesheet" href="../src/front.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="sidebar">
+        <button type="button" class="modal-close show-xs toggle-sidebar-btn">&times;</button>
+            <h2>Sidebar</h2>
+            <div class="danger-text">Danger</div>
+            <div class="danger-bg danger-text">Danger</div>
+            <div class="warning-bg warning-text">Warning</div>
+        </div>
+        <div class="container">
+            <header>
+                <div class="" style="display: flex; align-items: center; gap: var(--spacing-sm);">
+                    <button class="btn btn-outline show-xs toggle-sidebar-btn" title="Toggle sidebar">
+                        <i class="fa fa-bars"></i>
+                    </button>
+                    <h1>Header</h1>
+                </div>
+                <div class="actions">
+                    <div class="dropdown-wrapper" id="dropdown1">
+                        <button type="button" class="btn btn-outline dropdown-trigger"><i class="fa fa-ellipsis-h"></i></button>
+                        <div class="dropdown">
+                            <ul class="menu">
+                                <li><a href="#"><i class="fa fa-fw fa-check text-lighter mr-xs"></i>test</a></li>
+                                <li><a href="#"><i class="fa fa-fw fa-check text-lighter mr-xs"></i>test</a></li>
+                                <li><a href="#"><i class="fa fa-fw fa-check text-lighter mr-xs"></i>test</a></li>
+                                <li class="separator-label"><i class="fa fa-fw fa-check text-lighter mr-xs"></i>Text</li>
+                                <li><a href="#"><i class="fa fa-fw fa-check text-lighter mr-xs"></i>test</a></li>
+                                <li><a href="#"><i class="fa fa-fw fa-check text-lighter mr-xs"></i>test</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <button type="button" class="btn btn-outline" id="trig-modal1">Modal<i class="fa fa-angle-up ml-xs"></i></button>
+                    <a href="#" class="btn btn-outline"><i class="fa fa-cog mr-xs text-lighter"></i>Action</a>
+                    <div class="dropdown-wrapper" id="dropdown2">
+                        <a href="#" class="avatar-btn dropdown-trigger">
+                            <img src="/files/avatar-gen1936f00b9e2ba69ed2f6f999ed7db9ab.jpg" alt="Avatar" class="avatar-img">
+                            <span class="avatar-indicator"></span>
+                        </a>
+                        <div class="dropdown">
+                            <ul class="menu">
+                                <li><a href="#"><i class="fa fa-fw fa-user text-lighter mr-xs"></i>Profile</a></li>
+                                <li><a href="#"><i class="fa fa-fw fa-wrench text-lighter mr-xs"></i>Settings</a></li>
+                                <li class="separator"></li>
+                                <li><a href="#"><i class="fa fa-fw fa-sign-out text-lighter mr-xs"></i>Logout</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </header>
+            <div class="breadcrumb-wrapper">
+                <div class="breadcrumb">
+                    <a href="#" class="breadcrumb-item"><i class="fa fa-home mr-xs"></i>Home</a>
+                    <span class="breadcrumb-separator">›</span>
+                    <a href="#" class="breadcrumb-item danger-text">Page</a>
+                    <span class="breadcrumb-separator">›</span>
+                    <span class="breadcrumb-current">Current Page</span>
+                </div>
+            </div>
+            <div class="note">
+                <p>Notice or note. Some <a href="#">link</a>. <span class="danger-text">Danger</span> or <span class="warning-text">Warning</span>.</p>
+            </div>
+            <div class="note danger-bg standalone">
+                <h3 class="mt-0 danger-text"><i class="fa fa-exclamation-circle mr-xs"></i>Danger</h3>
+                <p>Notice or note. Some <a href="#">link</a>. <span class="danger-text">Danger</span>.</p>
+            </div>
+            <div class="note warning-bg warning-text">
+                <h3>Warning</h3>
+                <p>Notice or note. Some <a href="#">link</a>. <span class="warning-text">Warning</span>.</p>
+            </div>
+
+            <div class="content">
+                <h2>Content</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            </div>
+        </div>
+    </div>
+
+
+    <div id="modal1" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 style="flex-grow: 1">Title</h3>
+                <div class="actions">
+                    <button type="button" class="btn btn-outline">dismiss</button>
+                    <button type="button" class="modal-close modal-closable">&times;</button>
+                </div>
+            </div>
+            <div class="modal-body">
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-link">dismiss</button>
+                <button type="button" class="btn btn-outline">dismiss</button>
+                <button type="button" class="btn btn-secondary" id="modal1-btn-ok">OK</button>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="example1.js"></script>
+</body>
+</html>

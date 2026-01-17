@@ -1,0 +1,48 @@
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css');
+
+@import "components/variables.css";
+@import "components/base.css";
+@import "components/buttons.css";
+@import "components/note.css";
+@import "components/breadcrumb.css";
+@import "components/dropdown.css";
+@import "components/modal.css";
+@import "components/avatar-button.css";
+@import "components/spacing.css";
+
+.content {
+    font-size: 1.125rem;
+    line-height: 1.8;
+    padding: var(--spacing-xl);
+    overflow-y: auto;
+    flex: 1;
+    height: 100%;
+    /* max-width: 1000px; */
+    border-right: 1px solid var(--color-border);
+}
+
+.actions {
+    display: flex;
+    gap: var(--spacing-sm);
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.show-xs {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .show-xs {
+        display: inline-block;
+    }
+
+    .sidebar {
+        position: absolute;
+        top: 0;
+        left: -280px;
+        height: 100%;
+        background: var(--color-surface);
+        z-index: 1000;
+    }
+}

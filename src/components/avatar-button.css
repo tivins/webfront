@@ -1,0 +1,58 @@
+
+/* Avatar Button - Modern Style */
+.avatar-btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 3px;
+    border-radius: 50%;
+    /*background: linear-gradient(135deg, var(--color-accent) 0%, var(--color-surface) 100%);*/
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    text-decoration: none;
+}
+
+.avatar-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+/*
+.avatar-btn:active {
+    transform: scale(0.98);
+}*/
+
+.avatar-img {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--color-surface);
+    display: block;
+}
+
+/* Petit indicateur de statut en bas à droite */
+.avatar-indicator {
+    position: absolute;
+    bottom: 2px;
+    right: 2px;
+    width: 12px;
+    height: 12px;
+    background: #22c55e;
+    border: 2px solid var(--color-surface);
+    border-radius: 50%;
+}
+
+/* Animation subtile au hover */
+.avatar-btn::after {
+    content: '';
+    position: absolute;
+    inset: -2px;
+    border-radius: 50%;
+    border: 2px solid transparent;
+    transition: border-color 0.2s ease;
+}
+
+.avatar-btn:hover::after {
+    border-color: var(--color-border);
+}
