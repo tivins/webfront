@@ -6,18 +6,16 @@ import {el} from "../src/components/utils.js";
 document.addEventListener("DOMContentLoaded", function(e) {
     const layout = new Layout1();
     document.body.append(layout);
-    /*
-    layout.headerElement.innerHTML += `
-        <button class="btn btn-outline show-xs toggle-sidebar-btn" title="Toggle sidebar">
-          <i class="fa fa-bars"></i>
-        </button>`;
-        */
-    layout.sideBarElement.innerHTML += `<h2>Sidebar</h2>
-      <ul class="menu">
-        <li><a href="#">aa</a></li>
-      </ul>`;
 
-    layout.bodyElement.innerHTML = '<h1>Page</h1>';
+
+    layout.sideBarElement.append(
+        el('h2', {}, 'Sidebar'),
+        el('ul', {class: 'menu'},
+            el('li', {}, el('a', {href: '#'}, 'aa'))
+        )
+    );
+
+    layout.bodyElement.append(el('h1', {}, 'Page'));
 
     const breadcrumb = new Breadcrumb()
         .addItem("Home", "/")

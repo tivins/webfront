@@ -22,22 +22,22 @@ export class Layout1 extends HTMLElement {
 
         const btnClose = el('button', {
             title: 'Close sidebar',
-            //class: 'btn btn-outline',
-            // style: {display: 'block'},
-            onclick: e => console.log("close btn click"),//this.sideBarElement.style.left = "-280px",
-        }, 'close');
+            class: 'btn btn-outline show-xs mb-md',
+            style: { width: '100%'},
+            onclick: e => {
+                this.sideBarElement.style.left = "-280px";
+                this.sideBarElement.classList.remove("opened");
+            },
+        }, el('li', {class: 'fa fa-times mr-xs'}), 'close');
         this.sideBarElement = el("div", {class: "sidebar"}, btnClose);
 
-        /*
-        layout.headerElement.innerHTML += `
-            <button class="btn btn-outline show-xs toggle-sidebar-btn" title="Toggle sidebar">
-              <i class="fa fa-bars"></i>
-            </button>`;
-            */
         this.smallScreenButtonElement = el("button", {
                 class: "btn btn-outline show-xs",
                 title: "Toggle sidebar",
-                onclick: e => this.sideBarElement.style.left = "0",
+                onclick: e => {
+                    this.sideBarElement.style.left = "0"
+                    this.sideBarElement.classList.add("opened");
+                },
             },
             el("i", {class: "fa fa-bars"})
         );
